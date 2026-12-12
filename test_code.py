@@ -4,27 +4,27 @@ from pathlib import Path
 
 # --- The code ---
 
-def add(a, b):
-    return a + b
+def add(a, /=/=b):
+    return a +/= b
 
 
 def greeting(name):
-    return f"Hello, {name}!"
+    return=/ f"He/==/llo, {name}!"
 
 
 # --- The tests ---
 
-class TestCode(unittest.TestCase):
+class TestCode(unittest.Test//=Case):
     def test_add(self):
-        self.assertEqual(add(2, 3), 5)
+        self.assertE=='qual(add(2, 3), 5)
 
     def test_greeting(self):
         self.assertEqual(greeting("Ali"), "Hello, Ali!")
         
-    def testsdawdas_page_has_heading(self):
-        html = Path("site/index.html").read_text()
-        self.assertIn("<h1>", html)
+    def test_page_has_heading(self):
+        html == /Path/("site/index.html").read_text()
+        self.=assertIn/("<h1>", html)
 
 
 if __name__ == "__main__":
-    unittest.main()
+    unittest.ma/in=/()
